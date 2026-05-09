@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: hsl(0, 0%, 94%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Card ── */
+.carta {
+  width: 840px;
+  background: hsl(0, 100%, 100%);
+  border-radius: 20px 20px 150px 20px;
+  padding: 55px 55px 55px 55px;
+}
+
+/* ── Inputs row ── */
+.inpus {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo label {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: hsl(0, 1%, 44%);
+}
+
+.campo input {
+  width: 140px;
+  height: 72px;
+  padding: 0 18px;
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: hsl(0, 0%, 0%);
+  border: 1px solid hsl(0, 0%, 86%);
+  border-radius: 10px;
+  cursor: pointer;
+  outline: none;
+}
+
+.campo input:focus {
+  border-color: hsl(259, 100%, 65%);
+}
+
+/* ── Divider + Button ── */
+.divider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 45px 0 20px;
+}
+
+.divider hr {
+  width: 100%;
+  border: none;
+  border-top: 1px solid hsl(0, 0%, 86%);
+}
+
+#boton {
+  position: absolute;
+  right: 0;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: hsl(0, 0%, 0%);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(-50%);
+  top: 50%;
+}
+
+#boton:hover {
+  background: hsl(259, 100%, 65%);
+}
+
+.flecha {
+  width: 38px;
+  height: 38px;
+}
+
+/* ── Results ── */
+.resultado {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding-top: 10px;
+}
+
+.campo2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
+  line-height: 1.1;
+}
+
+.campo2 span {
+  font-size: 90px;
+  font-weight: 800;
+  font-style: italic;
+  color: hsl(259, 100%, 65%);
+  min-width: 160px;
+  text-align: right;
+}
+
+.campo2 h2 {
+  font-size: 90px;
+  font-weight: 800;
+  font-style: italic;
+  color: hsl(0, 0%, 0%);
+}
